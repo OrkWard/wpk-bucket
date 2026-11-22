@@ -12,7 +12,10 @@
             "hash": "14f9d6190d5d118bd61a7067a6b00e27e6a82f5f42a94e675792ec7734e09aca"
         }
     },
-    "bin": "subl.exe",
+    "bin": [
+        "subl.exe",
+        "sublime_text.exe"
+    ],
     "shortcuts": [
         [
             "sublime_text.exe",
