@@ -1,9 +1,9 @@
 {
-    "version": "0.3.13",
-    "description": "gx, a Go coding agent CLI on top of pi, built from git.lan:gx.git @ v0.3.13",
+    "version": "0.3.17",
+    "description": "gx, a Go coding agent CLI on top of pi, built from git.lan:gx.git @ v0.3.17",
     "homepage": "git.lan:gx.git",
     "license": "Proprietary",
-    "url": "https://s3.orkward.dev/winpkgs-bucket/gx/0.3.13/gx.exe",
-    "hash": "529cf758cc81439a1d56bcbe630cc266a37821f9eb4e15cb5240676e0a80e2fe",
+    "url": "https://s3.orkward.dev/winpkgs-bucket/gx/0.3.17/gx.exe",
+    "hash": "68dff70294fe519ef9f30604d5222686097c90eb7ae7bf09cec377160b7b2e9a",
     "bin": "gx.exe"
 }
