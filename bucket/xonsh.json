@@ -1,0 +1,16 @@
+{
+    "version": "0.25.0",
+    "description": "xonsh, a Python-powered shell, bundled with CPython 3.14.8 (python-build-standalone) and xonsh[full]",
+    "homepage": "https://xon.sh",
+    "license": "BSD-2-Clause",
+    "url": "https://s3.orkward.dev/winpkgs-bucket/xonsh/0.25.0/xonsh.zip",
+    "hash": "a6794d6dac99081e9708819cc1a6ef8e4785e6959377853fe32bbc22b8d878c6",
+    "extract_dir": "xonsh",
+    "bin": [
+        [
+            "python.exe",
+            "xonsh",
+            "-m xonsh"
+        ]
+    ]
+}
