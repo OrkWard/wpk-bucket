@@ -1,16 +1,15 @@
 {
     "version": "0.25.0",
-    "description": "xonsh, a Python-powered shell, bundled with CPython 3.14.8 (python-build-standalone) and xonsh[full]",
+    "description": "xonsh, a Python-powered shell, run through a bundled uv 0.12.23 as `uv tool run --from xonsh[full]==0.25.0`",
     "homepage": "https://xon.sh",
     "license": "BSD-2-Clause",
-    "url": "https://s3.orkward.dev/winpkgs-bucket/xonsh/0.25.0/xonsh.zip",
-    "hash": "a6794d6dac99081e9708819cc1a6ef8e4785e6959377853fe32bbc22b8d878c6",
-    "extract_dir": "xonsh",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.12.23/uv-x86_64-pc-windows-msvc.zip",
+    "hash": "75d05de6762778c31ee183398de7dd15093fad0ed90b1f236d8205ea5ec00c90",
     "bin": [
         [
-            "python.exe",
+            "uv.exe",
             "xonsh",
-            "-m xonsh"
+            "tool run --python 3.14 --from xonsh[full]==0.25.0 xonsh"
         ]
     ]
 }
