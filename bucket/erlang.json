@@ -1,0 +1,18 @@
+{
+    "version": "29.1.3",
+    "description": "A programming language used to build massively scalable soft real-time systems with requirements on high availability.",
+    "homepage": "https://www.erlang.org",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://s3.orkward.dev/winpkgs-bucket/erlang/29.1.3/erlang-29.1.3.zip",
+            "hash": "9493d58528ee268f60caf1e18afa749d90b04b2a1c6eec8dcf4bcee15a88a466"
+        }
+    },
+    "extract_dir": "erlang-29.1.3",
+    "bin": [
+        "bin\\erl.exe",
+        "bin\\erlc.exe",
+        "bin\\escript.exe"
+    ]
+}
