@@ -1,9 +1,9 @@
 {
-    "version": "3.0.0",
+    "version": "3.1.0",
     "description": "Fast .tool-versions manager with native offline shims for Node.js, Go, Zig, ZLS, npm packages and Go packages, and Java, MSVC, GCC and LLVM MinGW through selever exec",
     "homepage": "https://github.com/OrkWard/selever",
     "license": "MIT",
-    "url": "https://s3.orkward.dev/winpkgs-bucket/selever/3.0.0/selever.exe",
-    "hash": "86310834f67ecf44250c350c9861574297ae188cc43c7df5675f0cc37430d9f5",
+    "url": "https://s3.orkward.dev/winpkgs-bucket/selever/3.1.0/selever.exe",
+    "hash": "cc190485ce41d5d3020e7f8684efa7aebaa01566ab766966f9a0036536134cbc",
     "bin": "selever.exe"
 }
