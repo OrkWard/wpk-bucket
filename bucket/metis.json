@@ -1,0 +1,9 @@
+{
+    "version": "1.0.0",
+    "description": "metis, a Go coding agent CLI on top of pi, built from git.lan:gx.git @ v1.0.0",
+    "homepage": "git.lan:gx.git",
+    "license": "Proprietary",
+    "url": "https://s3.orkward.dev/winpkgs-bucket/metis/1.0.0/metis.exe",
+    "hash": "f5cffef91d5d2c6e5ff198d34e1958f5388b5237885b7b36e5c8d6d232423119",
+    "bin": "metis.exe"
+}
